@@ -15,6 +15,7 @@ import ContactPage from './pages/ContactPage';
 import ReviewsPage from './pages/ReviewsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import DisclaimerPage from './pages/DisclaimerPage';
+import MizaajResetPage from "./pages/MizaajResetPage";
 
 function App() {
     return (
@@ -37,6 +38,7 @@ function App() {
                         <Route path="/privacy" element={<PrivacyPage />} />
                         <Route path="/disclaimer" element={<DisclaimerPage />} />
                         <Route path="*" element={<Navigate to="/" replace />} />
+                        <Route path="/mizaaj-reset" element={<MizaajResetPage />} />
                     </Routes>
                 </main>
                 <Footer />
