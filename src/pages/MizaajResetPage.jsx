@@ -25,7 +25,7 @@ import { IMAGES } from "@/data/site";
 
 // WhatsApp number with country code, without +
 // Example: 923001234567
-const WHATSAPP_NUMBER = "YOUR_WHATSAPP_NUMBER";
+const WHATSAPP_NUMBER = "+923020465337";
 
 const ORIGINAL_PRICE = 50;
 const OFFER_PRICE = 19;
